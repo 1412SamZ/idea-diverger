@@ -1,0 +1,15 @@
+{
+  "name": "idea-diverger",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "把一句开发想法变成一份可核查的注意点清单",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
